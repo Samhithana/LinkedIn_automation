@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Profile</title>
+  <link rel="stylesheet" href="static/style.css">
+
+</head>
+<body>
+  <h2>Profile Page</h2>
+
+<button id="connect" onclick="sendRequest()">Connect</button>
+  <div id="status" style="display:none; margin-top:20px; color:green;">
+  Connection Request Sent
+</div>
+
+<script>
+function sendRequest() {
+  document.getElementById("status").style.display = "block";
+}
+</script>
+
+</body>
+</html>

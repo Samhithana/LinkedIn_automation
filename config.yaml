@@ -1,0 +1,4 @@
+email: test@example.com
+password: password
+login_page: "file:///D:/Linkedin-automation/network-automation/mock-site/login.html"
+message_page: "file:///D:/Linkedin-automation/network-automation/mock-site/messages.html"
